@@ -1,2 +1,3 @@
-# Holographic neural networks via phase-encoded interference
+# NooPhase
+Holographic neural networks via phase-encoded interference
 
